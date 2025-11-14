@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ascend Analytics - Elevate Your Business</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for aesthetic elements -->
+    <script type="module">
+      import { createIcons, Search, Menu, X, Target, Zap, Clock, Mail, Phone, MapPin } from 'https://cdn.jsdelivr.net/npm/lucide@latest/dist/esm/lucide.js';
+      createIcons({ icons: { Search, Menu, X, Target, Zap, Clock, Mail, Phone, MapPin } });
+    </script>
+    <style>
+        /* Custom font import and fallback for a professional look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom gradient for the hero section */
+        .hero-bg {
+            background: linear-gradient(135deg, #4338CA 0%, #6366F1 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Mobile Menu Container (Initially hidden) -->
+    <div id="mobile-menu" class="fixed inset-0 bg-indigo-900 bg-opacity-95 z-50 hidden transition-opacity duration-300">
+        <div class="flex justify-end p-6">
+            <button onclick="toggleMenu()" class="text-white">
+                <i data-lucide="x" class="w-8 h-8"></i>
+            </button>
+        </div>
+        <nav class="flex flex-col items-center space-y-8 mt-10">
+            <a href="#services" onclick="toggleMenu()" class="text-white text-2xl font-semibold hover:text-indigo-200 transition duration-150">Services</a>
+            <a href="#about" onclick="toggleMenu()" class="text-white text-2xl font-semibold hover:text-indigo-200 transition duration-150">About Us</a>
+            <a href="#contact" onclick="toggleMenu()" class="text-white text-2xl font-semibold hover:text-indigo-200 transition duration-150">Contact</a>
+        </nav>
+    </div>
+
+    <!-- 1. Header & Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4 md:justify-start md:space-x-10">
+                <!-- Logo -->
+                <div class="flex justify-start lg:w-0 lg:flex-1">
+                    <a href="#" class="flex items-center text-indigo-600 text-2xl font-bold">
+                        <i data-lucide="target" class="w-6 h-6 mr-2"></i>
+                        Ascend Analytics
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-10">
+                    <a href="#services" class="text-base font-medium text-gray-500 hover:text-indigo-600 transition duration-150">Services</a>
+                    <a href="#about" class="text-base font-medium text-gray-500 hover:text-indigo-600 transition duration-150">About Us</a>
+                    <a href="#contact" class="text-base font-medium text-gray-500 hover:text-indigo-600 transition duration-150">Contact</a>
+                </nav>
+                
+                <!-- CTA Button (Desktop) -->
+                <div class="hidden md:flex items-center justify-end md:flex-1 lg:w-0">
+                    <a href="#contact" class="ml-8 whitespace-nowrap inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-lg shadow-sm text-base font-medium text-white bg-indigo-600 hover:bg-indigo-700 transition duration-150">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button type="button" onclick="toggleMenu()" class="bg-white rounded-md p-2 inline-flex items-center justify-center text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500">
+                        <span class="sr-only">Open menu</span>
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- JavaScript for Mobile Menu Toggle -->
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        function toggleMenu() {
+            mobileMenu.classList.toggle('hidden');
+        }
+    </script>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section class="hero-bg text-white pt-16 pb-20 sm:pt-24 sm:pb-28">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl">
+                    <span class="block">Elevate Your Strategy.</span>
+                    <span class="block text-indigo-200 mt-2">Simplify Your Growth.</span>
+                </h2>
+                <p class="mt-3 max-w-md mx-auto text-xl sm:text-2xl text-indigo-100 md:mt-5 md:max-w-3xl">
+                    We turn complex data into clear, actionable business intelligence to drive measurable success.
+                </p>
+                <div class="mt-10 sm:flex sm:justify-center">
+                    <div class="rounded-lg shadow">
+                        <a href="#contact" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-indigo-600 bg-white hover:bg-indigo-50 md:py-4 md:text-lg md:px-10 transition duration-150">
+                            Book a Free Consultation
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Services Section -->
+        <section id="services" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:text-center">
+                    <h3 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Our Solutions</h3>
+                    <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                        Data-Driven Services for Real Impact
+                    </p>
+                </div>
+
+                <div class="mt-20">
+                    <dl class="space-y-10 md:space-y-0 md:grid md:grid-cols-3 md:gap-x-8 md:gap-y-10">
+                        
+                        <!-- Service 1 -->
+                        <div class="relative flex flex-col items-center text-center p-6 bg-gray-50 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                            <i data-lucide="zap" class="h-10 w-10 text-indigo-600 mb-4"></i>
+                            <dt class="text-xl font-bold text-gray-900 mb-2">
+                                Strategic Planning
+                            </dt>
+                            <dd class="mt-2 text-base text-gray-500">
+                                Develop clear, three-to-five year growth roadmaps based on market analysis and internal capacity assessments.
+                            </dd>
+                        </div>
+
+                        <!-- Service 2 -->
+                        <div class="relative flex flex-col items-center text-center p-6 bg-gray-50 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                            <i data-lucide="target" class="h-10 w-10 text-indigo-600 mb-4"></i>
+                            <dt class="text-xl font-bold text-gray-900 mb-2">
+                                Performance Analytics
+                            </dt>
+                            <dd class="mt-2 text-base text-gray-500">
+                                Implement custom dashboards and KPIs to track real-time performance and identify operational bottlenecks quickly.
+                            </dd>
+                        </div>
+
+                        <!-- Service 3 -->
+                        <div class="relative flex flex-col items-center text-center p-6 bg-gray-50 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                            <i data-lucide="clock" class="h-10 w-10 text-indigo-600 mb-4"></i>
+                            <dt class="text-xl font-bold text-gray-900 mb-2">
+                                Efficiency Optimization
+                            </dt>
+                            <dd class="mt-2 text-base text-gray-500">
+                                Streamline workflows and automate routine tasks to reduce overhead costs and maximize team productivity.
+                            </dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. About Us Section -->
+        <section id="about" class="py-16 sm:py-24 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:grid lg:grid-cols-2 lg:gap-8 lg:items-center">
+                    <div class="lg:col-span-1">
+                        <h3 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Who We Are</h3>
+                        <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                            A Decade of Proven Results
+                        </p>
+                        <p class="mt-4 text-lg text-gray-500">
+                            Founded in 2014, Ascend Analytics was created to bridge the gap between complex business data and executive decision-making. We are a team of experienced analysts and strategic thinkers dedicated to providing transparent, measurable, and sustainable growth solutions for businesses of all sizes.
+                        </p>
+                        <ul class="mt-8 space-y-4 text-gray-600">
+                            <li class="flex items-start">
+                                <i data-lucide="check" class="flex-shrink-0 h-6 w-6 text-indigo-500 mr-2"></i>
+                                <span>100% data-integrity commitment.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check" class="flex-shrink-0 h-6 w-6 text-indigo-500 mr-2"></i>
+                                <span>Tailored strategies, not boxed solutions.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check" class="flex-shrink-0 h-6 w-6 text-indigo-500 mr-2"></i>
+                                <span>Focused on long-term client success.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Placeholder Image (Responsive) -->
+                    <div class="mt-10 lg:mt-0 lg:col-span-1">
+                        <img class="w-full h-auto object-cover rounded-xl shadow-2xl" 
+                             src="https://placehold.co/800x600/6366F1/FFFFFF?text=Team+Working+on+Strategy" 
+                             alt="Placeholder image of a team collaborating on a strategy."
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x600/374151/FFFFFF?text=Analytics+Team'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Contact Form Section -->
+        <section id="contact" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:grid lg:grid-cols-3 lg:gap-8">
+                    <!-- Contact Info Column -->
+                    <div class="lg:col-span-1 mb-10 lg:mb-0">
+                        <h3 class="text-3xl font-extrabold text-gray-900">Get In Touch</h3>
+                        <p class="mt-4 text-lg text-gray-500">
+                            Ready to transform your business? Drop us a message or find our details below.
+                        </p>
+                        
+                        <div class="mt-8 space-y-4">
+                            <p class="flex items-center text-gray-600">
+                                <i data-lucide="mail" class="h-6 w-6 text-indigo-600 mr-3"></i>
+                                info@ascendanalytics.com
+                            </p>
+                            <p class="flex items-center text-gray-600">
+                                <i data-lucide="phone" class="h-6 w-6 text-indigo-600 mr-3"></i>
+                                +1 (555) 123-4567
+                            </p>
+                            <p class="flex items-center text-gray-600">
+                                <i data-lucide="map-pin" class="flex-shrink-0 h-6 w-6 text-indigo-600 mr-3"></i>
+                                100 Innovation Drive, Suite 200, Metropolis, CA 90210
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Column -->
+                    <div class="lg:col-span-2 bg-gray-50 p-8 rounded-xl shadow-lg">
+                        <form action="#" method="POST" class="space-y-6">
+                            <div>
+                                <label for="full-name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <input type="text" id="full-name" name="full-name" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500">
+                            </div>
+
+                            <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                                <div>
+                                    <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                    <input type="email" id="email" name="email" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500">
+                                </div>
+                                <div>
+                                    <label for="company" class="block text-sm font-medium text-gray-700">Company Name</label>
+                                    <input type="text" id="company" name="company" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700">How can we help you?</label>
+                                <textarea id="message" name="message" rows="4" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+                            </div>
+
+                            <div>
+                                <button type="submit" class="w-full flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-indigo-600 hover:bg-indigo-700 shadow-md transition duration-150">
+                                    Send Message
+                                </button>
+                            </div>
+                            <p id="form-message" class="text-sm text-center text-gray-500 hidden">Thank you for your inquiry! We will be in touch soon.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Form Submission Handler (Non-functional as there is no backend, but provides UI feedback) -->
+        <script>
+            document.querySelector('#contact form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                // Simulate form submission success
+                document.getElementById('form-message').classList.remove('hidden');
+                document.querySelector('#contact form').reset();
+                
+                // Hide the message after 5 seconds
+                setTimeout(() => {
+                    document.getElementById('form-message').classList.add('hidden');
+                }, 5000);
+            });
+        </script>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+                <p class="text-sm text-gray-400">&copy; 2024 Ascend Analytics. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#about" class="text-sm text-gray-400 hover:text-white">Privacy Policy</a>
+                    <a href="#services" class="text-sm text-gray-400 hover:text-white">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
